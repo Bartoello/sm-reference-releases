@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "id": "projekt-taryfikatora-113",
+      "date": "2026-12-18",
+      "projectDate": "2026-12-04",
+      "status": "Projekt",
+      "title": "Wyższe mandaty za postój",
+      "description": "Projekt nr 113 przewiduje wyższe mandaty za nieprawidłowe zatrzymanie i postój, m.in. za niestosowanie się do znaków B-35 i B-36.",
+      "notice": "Za niestosowanie się do znaków B-35 i B-36 nadal obowiązywał mandat w wysokości 100 zł.",
+      "comparison": {
+        "current": "100 zł",
+        "proposed": "300 zł"
+      },
+      "image": "parking-project",
+      "sourceLabel": "Zobacz projekt w RCL",
+      "sourceUrl": "https://legislacja.rcl.gov.pl/projekt/12417652"
+    }
+  ]
+}
